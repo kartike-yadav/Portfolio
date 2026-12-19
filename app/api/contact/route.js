@@ -19,20 +19,4 @@ export async function POST(request) {
     if (key && to) {
       const r = await fetch('https://api.resend.com/emails', {
         method: 'POST',
-        headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ from: 'Portfolio <onboarding@resend.dev>', to: [to], reply_to: e, subject: `Portfolio message from ${n}`, text: `Name: ${n}\nEmail: ${e}\n\n${m}` }),
-      });
-      if (!r.ok) throw new Error(`Resend ${r.status}: ${(await r.text()).slice(0, 200)}`);
-    } else if (process.env.VERCEL) {
-      throw new Error('Env vars missing on this deployment (RESEND_API_KEY / CONTACT_TO_EMAIL)');
-    } else {
-      const dir = path.join(process.cwd(), 'data');
-      fs.mkdirSync(dir, { recursive: true });
-      fs.appendFileSync(path.join(dir, 'messages.jsonl'), JSON.stringify({ at: new Date().toISOString(), n, e, m }) + '\n');
-    }
-  } catch (err) {
-    console.error(err);
-    return Response.json({ error: 'DEBUG: ' + err.message }, { status: 500 });
-  }
-  return Response.json({ ok: true });
-}
+        headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json'
