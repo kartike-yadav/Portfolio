@@ -43,7 +43,7 @@ export default function Home() {
           </div>
           <div className="hero__visual">
             <div className="orb" aria-hidden="true"><i className="orb__ring"></i></div>
-            <Image className="hero__img" src="/images/hero-cutout.webp" width={417} height={909} priority quality={90} alt="Kartike Yadav in a navy double-breasted suit" />
+            <Image className="hero__img" src="/images/hero-main.webp" width={659} height={1028} priority quality={90} alt="Kartike Yadav in a navy t-shirt with mountains behind" />
             <span className="floor" aria-hidden="true"></span>
           </div>
           <p className="scroll label">SCROLL TO EXPLORE ↓</p>
