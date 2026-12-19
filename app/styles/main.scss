@@ -36,7 +36,7 @@ h2{font-size:clamp(2.2rem,6vw,5rem);margin:.5rem 0 1.5rem}.big{font-size:clamp(2
 .card h3{font-size:1.5rem;margin:3rem 0 .8rem}.card p{color:$text2;font-size:.95rem}
 .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;@include md{grid-template-columns:1fr}}
 .proj{min-height:280px;display:flex;flex-direction:column;h3{font-size:clamp(1.8rem,4vw,3rem);margin:auto 0 .8rem;overflow-wrap:anywhere}p{color:$text2}b{@include label;color:$chrome;margin-top:1.2rem;font-weight:400}&:hover b{color:$accent}}
-.lab{background:$bg2}.mask{font:700 clamp(4rem,22vw,20rem)/.9 $font;letter-spacing:-.06em;background:linear-gradient(rgba(5,6,7,.25),rgba(5,6,7,.25)),url(/images/personal.webp) center 35%/cover;-webkit-background-clip:text;background-clip:text;color:transparent;margin:1rem 0 2rem;filter:grayscale(1) contrast(1.2)}
+.lab{background:$bg2}.mask{font:700 clamp(4rem,22vw,20rem)/.9 $font;letter-spacing:-.06em;background:linear-gradient(rgba(5,6,7,.25),rgba(5,6,7,.25)),url(/images/experiment.webp) center/cover;-webkit-background-clip:text;background-clip:text;color:transparent;margin:1rem 0 2rem;filter:grayscale(1) contrast(1.2)}
 .tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem;li{@include label;border:1px solid $line;border-radius:99px;padding:.5rem 1rem}}
 .spec{display:grid;grid-template-columns:auto 1fr;gap:.6rem 1.5rem;margin-top:2rem;padding:1.4rem;border:1px solid $line;border-radius:8px;background:$card;font:.8rem $mono;dt{color:$text2}}
 .contact__grid{display:grid;grid-template-columns:1.3fr .7fr;gap:3rem;margin-top:3rem;@include md{grid-template-columns:1fr}}

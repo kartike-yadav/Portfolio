@@ -83,7 +83,7 @@ export default function Home() {
           <h2 className="big" data-reveal>THE EXPERIMENTAL SPACE.</h2>
           <div className="mask" aria-hidden="true">EXPLORE</div>
           <ul className="tags" data-reveal><li>PYTHON VISUAL EXPERIMENTS</li><li>MATHEMATICAL &amp; GEOMETRIC GRAPHICS</li><li>DIGITAL ILLUSTRATION</li><li>TECHNOLOGY &amp; ENGINEERING</li><li>PERSONAL PHOTOGRAPHY</li></ul>
-          <p className="muted" data-reveal>Beyond code, I play guitar and experiment with ways to represent ideas visually — more on Instagram.</p>
+          <p className="muted" data-reveal>The lettering above is a Maurer rose, r = sin(nθ), drawn with Python — the kind of mathematical and geometric visual I enjoy experimenting with. More on Instagram.</p>
         </section>
 
         <section className="sec contact" id="contact">
