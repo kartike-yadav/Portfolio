@@ -46,3 +46,22 @@ form{display:grid;gap:1.2rem;label{@include label;display:grid;gap:.4rem}input,t
 .foot{display:grid;gap:1.2rem;padding:3rem $pad;border-top:1px solid $line;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));nav{@include label}}
 .hp,[data-reveal]{will-change:auto}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.loader{display:none}}
+
+// ---- cutout interactions ----
+.hero{overflow:hidden;h1{position:relative;z-index:1}}
+.hero__visual{position:relative;z-index:2;justify-self:center;width:auto;height:min(76vh,720px);aspect-ratio:257/752;margin:0 0 0 -8%;perspective:900px;
+ @include md{height:min(56vh,500px);margin:1rem auto 0;order:-1}}
+.hero__img{position:relative;z-index:3;width:100%;height:100%;object-fit:contain;aspect-ratio:auto;filter:drop-shadow(0 0 1px rgba(221,225,229,.5)) drop-shadow(0 30px 35px rgba(0,0,0,.75));will-change:transform}
+.hero .orb{right:auto;bottom:auto;left:50%;top:42%;width:230%;margin:-115% 0 0 -115%;z-index:1;opacity:.9;
+ @include md{width:200%;margin:-100% 0 0 -100%}}
+.floor{position:absolute;z-index:2;left:-30%;right:-30%;bottom:-2%;height:6%;background:radial-gradient(ellipse,rgba(0,0,0,.8),transparent 70%)}
+.astage{position:relative;width:min(100%,460px);justify-self:center;margin-top:3rem;--x:50%;--y:30%;
+ .disc{position:absolute;left:50%;top:52%;width:96%;aspect-ratio:1;margin:-48% 0 0 -48%;border-radius:50%;background:radial-gradient(circle at 30% 25%,#2b3238,$bg2 70%);border:1px solid $line;
+  &::after{content:'';position:absolute;inset:-5%;border-radius:50%;background:conic-gradient(transparent,rgba(221,225,229,.55),transparent 40%);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 1px));mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 1px));animation:spin 14s linear infinite}}
+ .cutimg{position:relative;display:block;width:100%;height:auto;filter:grayscale(1) contrast(1.08) drop-shadow(0 25px 30px rgba(0,0,0,.7));transition:transform .6s $ease}
+ .cutimg--color{position:absolute;inset:0;filter:contrast(1.05);opacity:0;transition:opacity .4s;
+  -webkit-mask-image:radial-gradient(circle 160px at var(--x) var(--y),#000 40%,transparent 100%);mask-image:radial-gradient(circle 160px at var(--x) var(--y),#000 40%,transparent 100%)}
+ &:hover .cutimg--color{opacity:1}&:hover .cutimg:first-of-type{transform:scale(1.02)}
+ .hint{position:absolute;left:0;bottom:-2rem;font-size:.62rem}}
+@media(hover:none){.astage .cutimg--color{opacity:1;-webkit-mask-image:none;mask-image:none}.astage .hint{display:none}}
+@keyframes spin{to{transform:rotate(360deg)}}

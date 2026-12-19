@@ -43,13 +43,19 @@ export default function Home() {
           </div>
           <div className="hero__visual">
             <div className="orb" aria-hidden="true"><i className="orb__ring"></i></div>
-            <figure className="frame"><Image className="hero__img" src="/images/hero.webp" width={640} height={800} priority alt="Kartike Yadav in a navy double-breasted suit on the Bennett University campus" /></figure>
+            <Image className="hero__img" src="/images/hero-cut.webp" width={257} height={752} priority quality={90} alt="Kartike Yadav in a navy double-breasted suit" />
+            <span className="floor" aria-hidden="true"></span>
           </div>
           <p className="scroll label">SCROLL TO EXPLORE ↓</p>
         </section>
 
         <section className="sec about" id="about">
-          <figure className="frame frame--round" data-reveal><Image src="/images/about.webp" width={900} height={1013} alt="Portrait of Kartike Yadav in a white shirt" /></figure>
+          <div className="astage" data-reveal>
+            <span className="disc" aria-hidden="true"></span>
+            <Image className="cutimg" src="/images/about-cut.webp" width={779} height={1256} quality={85} alt="Portrait of Kartike Yadav in a white shirt" />
+            <Image className="cutimg cutimg--color" src="/images/about-cut.webp" width={779} height={1256} quality={85} alt="" aria-hidden="true" />
+            <p className="label hint" aria-hidden="true">MOVE YOUR CURSOR — COLOUR REVEAL</p>
+          </div>
           <div>
             <p className="label" data-reveal>01 — ABOUT</p>
             <h2 data-reveal>BEYOND THE CODE.</h2>
