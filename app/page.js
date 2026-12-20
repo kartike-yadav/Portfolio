@@ -42,9 +42,14 @@ export default function Home() {
             <div className="cta"><a className="btn" data-magnet href="#work">EXPLORE MY WORK</a><a className="btn btn--ghost" data-magnet href="#contact">LET’S CONNECT</a></div>
           </div>
           <div className="hero__visual">
+            <span className="hdisc" aria-hidden="true"></span>
+            <div className="hero__fig">
+              <div className="aura" aria-hidden="true"></div>
+              <Image className="hero__img" src="/images/hero-main.webp" width={659} height={1028} priority quality={90} alt="Kartike Yadav looking up, mountains behind him" />
+              <Image className="hero__img hero__img--color" src="/images/hero-main.webp" width={659} height={1028} loading="eager" quality={90} alt="" aria-hidden="true" />
+            </div>
             <div className="orb" aria-hidden="true"><i className="orb__ring"></i></div>
-            <Image className="hero__img" src="/images/hero-main.webp" width={659} height={1028} priority quality={90} alt="Kartike Yadav in a navy t-shirt with mountains behind" />
-            <span className="floor" aria-hidden="true"></span>
+            <p className="label hint" aria-hidden="true">MOVE YOUR CURSOR — COLOUR REVEAL</p>
           </div>
           <p className="scroll label">SCROLL TO EXPLORE ↓</p>
         </section>

@@ -49,12 +49,13 @@ export default function Effects() {
       $$('[data-reveal]').forEach(el => gsap.from(el, { y: 40, opacity: 0, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 88%', once: true } }));
       gsap.to('.hero__visual', { yPercent: -8, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
       if (fine) {
-        const cut = $('.hero__img'), q = (t, p, d = 0.9) => gsap.quickTo(t, p, { duration: d, ease: 'power3' });
+        const cut = $('.hero__fig'), q = (t, p, d = 0.9) => gsap.quickTo(t, p, { duration: d, ease: 'power3' });
         gsap.set(cut, { transformPerspective: 900 });
         const ry = q(cut, 'rotationY'), rx = q(cut, 'rotationX'), ox = q('.orb', 'x', 1.2), oy = q('.orb', 'y', 1.2), hx = q('.hero h1', 'x', 1.2);
         addEventListener('pointermove', e => {
           const px = e.clientX / innerWidth - 0.5, py = e.clientY / innerHeight - 0.5;
-          ry(px * 16); rx(-py * 8); ox(px * -50); oy(py * -35); hx(px * -26);
+          const rc = cut.getBoundingClientRect(); cut.style.setProperty('--x', e.clientX - rc.left + 'px'); cut.style.setProperty('--y', e.clientY - rc.top + 'px');
+          ry(px * 14); rx(-py * 7); ox(px * -50); oy(py * -35); hx(px * -26);
         }, { signal });
         $$('[data-magnet]').forEach(b => {
           const x = gsap.quickTo(b, 'x', { duration: 0.5, ease: 'power3' }), y = gsap.quickTo(b, 'y', { duration: 0.5, ease: 'power3' });
